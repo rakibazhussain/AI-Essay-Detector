@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+transformers
+torch
+numpy
+scipy
+scikit-learn
+python-multipart
